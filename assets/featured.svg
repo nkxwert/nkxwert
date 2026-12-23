@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="72" viewBox="0 0 352 72">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Noto Sans KR","Noto Sans CJK KR",sans-serif}
+.bg{fill:#eff8ff}.panel{fill:#dfF1ff}.dot{fill:#cceaff}.ink{fill:#12344e}.muted{fill:#355d79}.blue{fill:#116ba6}.border{stroke:#a8d5f1;fill:#f7fcff}.line{stroke:#1775b0;fill:none}
+@media(prefers-color-scheme:dark){
+.bg{fill:#102639}.panel{fill:#18364e}.dot{fill:#234968}.ink{fill:#ebf7ff}.muted{fill:#bdddf3}.blue{fill:#8cd5ff}.border{stroke:#396380;fill:#142e45}.line{stroke:#86cfff}}
+</style>
+<rect x="0" y="0" width="352" height="72" rx="21" class="bg"/>
+<g transform="translate(22 24) scale(1.0000)"><path class="line" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" d="M3 3h7v7H3ZM14 3h7v7h-7ZM3 14h7v7H3ZM14 14h7v7h-7Z"/></g><text x="60" y="44" font-size="23" font-weight="650" class="ink">Featured Projects</text><g transform="translate(306 24) scale(0.9167)"><path class="line" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" d="M5 19 19 5M6 5h13v13"/></g>
+</svg>

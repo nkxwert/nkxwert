@@ -1,0 +1,48 @@
+name: Refresh profile activity
+on:
+  schedule:
+    - cron: '17 18 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/activity.py
+      - .github/workflows/update-profile.yml
+
+permissions:
+  contents: write
+
+jobs:
+  activity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public project stats and the contribution calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -f query='
+            query {
+              user(login: "nkxwert") {
+                repositories(first: 100, privacy: PUBLIC, ownerAffiliations: [OWNER]) {
+                  pageInfo { hasNextPage }
+                  nodes { name isFork stargazerCount primaryLanguage { name } }
+                }
+                contributionsCollection {
+                  contributionCalendar {
+                    totalContributions
+                    weeks { contributionDays { date contributionLevel } }
+                  }
+                }
+              }
+            }' | python3 .github/activity.py
+      - name: Publish changed cards
+        run: |
+          git add assets/activity.svg assets/blrome.svg assets/activity-tracker.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public GitHub activity cards"
+          git push

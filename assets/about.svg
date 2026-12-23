@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="262" viewBox="0 0 720 262">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,"Noto Sans KR","Noto Sans CJK KR",sans-serif}
+.bg{fill:#eff8ff}.panel{fill:#dfF1ff}.dot{fill:#cceaff}.ink{fill:#12344e}.muted{fill:#355d79}.blue{fill:#116ba6}.border{stroke:#a8d5f1;fill:#f7fcff}.line{stroke:#1775b0;fill:none}
+@media(prefers-color-scheme:dark){
+.bg{fill:#102639}.panel{fill:#18364e}.dot{fill:#234968}.ink{fill:#ebf7ff}.muted{fill:#bdddf3}.blue{fill:#8cd5ff}.border{stroke:#396380;fill:#142e45}.line{stroke:#86cfff}}
+</style>
+<rect x="0" y="0" width="720" height="262" rx="27" class="bg"/>
+<rect x="26" y="22" width="42" height="42" rx="15" class="dot"/><g transform="translate(35 31) scale(1.0000)"><path class="line" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2 M16 7a4 4 0 1 1-8 0a4 4 0 0 1 8 0"/></g><text x="82" y="52" font-size="28" font-weight="700" class="ink">About me</text><rect x="22" y="82" width="676" height="47" rx="14" class="panel"/><g transform="translate(39 94) scale(0.9583)"><path class="line" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" d="m7 7-5 5 5 5 M17 7l5 5-5 5 M14 4l-4 16"/></g><text x="79" y="114" font-size="23" font-weight="600" class="ink">Full-Stack Engineer  ·  Vibe Coder</text>
+<rect x="22" y="137" width="676" height="47" rx="14" class="panel"/><g transform="translate(39 149) scale(0.9583)"><path class="line" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" d="M12 6C9 4 6 4 2 5v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></g><text x="79" y="169" font-size="23" font-weight="500" class="ink">High School Student  ·  Security &amp; AI</text>
+<rect x="22" y="192" width="676" height="47" rx="14" class="panel"/><g transform="translate(39 204) scale(0.9583)"><path class="line" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z"/></g><text x="79" y="224" font-size="23" font-weight="500" class="ink">필요한 도구를 직접 만들고, 쓰면서 개선합니다.</text>
+
+</svg>
